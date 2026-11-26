@@ -1,0 +1,8 @@
+
+services:
+  market-uz:
+    build: .
+    container_name: market-uz
+    ports:
+      - "8080:80"
+    restart: unless-stopped
